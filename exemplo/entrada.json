@@ -1,0 +1,8 @@
+{
+  "distance_km": 6,
+  "payload_kg": 2,
+  "wind_kmh": 18,
+  "battery_wh": 500,
+  "cruise_kmh": 45,
+  "drops": 3
+}
